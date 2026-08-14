@@ -1,0 +1,309 @@
+/* ==========================================================================
+   SERÍ — THE GOURMET KITCHEN
+   Design System & Editorial Aesthetics (Inspired by Chicago Pastry UI)
+   ========================================================================== */
+
+:root {
+  /* Brand Color Palette */
+  --wine-950: #25030B;
+  --wine-900: #380512;
+  --wine-800: #4F091B; /* Primary Brand Wine */
+  --wine-700: #6B1127;
+  --wine-600: #881B34;
+  --wine-500: #AB2645;
+  --wine-100: #F6E7EB;
+
+  --cream-50: #FFFEFA;
+  --cream-100: #FAF4E9; /* Warm Background */
+  --cream-200: #F4EBD9;
+  --cream-300: #EADBC2;
+  --cream-400: #D8C3A0;
+
+  --gold-300: #F3DC9B;
+  --gold-400: #E2C376;
+  --gold-500: #C99D42; /* Metallic Gold Accent */
+  --gold-600: #AA7F28;
+
+  --charcoal-900: #191415;
+  --charcoal-800: #2C2426;
+  --charcoal-600: #5C5254;
+  --charcoal-400: #8C8083;
+  --charcoal-200: #D5CED0;
+
+  --veg-green: #2E7D32;
+  --veg-green-bg: #E8F5E9;
+
+  /* Typography */
+  --font-serif: 'Playfair Display', 'Cormorant Garamond', Georgia, serif;
+  --font-sans: 'Montserrat', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-body: 'Outfit', 'Montserrat', -apple-system, sans-serif;
+
+  /* Elevation & Shadows */
+  --shadow-sm: 0 2px 8px rgba(79, 9, 27, 0.06);
+  --shadow-md: 0 8px 24px rgba(79, 9, 27, 0.09);
+  --shadow-lg: 0 16px 40px rgba(79, 9, 27, 0.14);
+  --shadow-xl: 0 24px 60px rgba(37, 3, 11, 0.22);
+  --shadow-inner: inset 0 2px 4px rgba(0, 0, 0, 0.05);
+
+  /* Radius */
+  --radius-sm: 8px;
+  --radius-md: 14px;
+  --radius-lg: 22px;
+  --radius-full: 9999px;
+
+  /* Transitions */
+  --transition-fast: 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+  --transition-smooth: 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+  --transition-slow: 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* Reset & Global */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+  font-size: 16px;
+  background-color: var(--cream-100);
+  color: var(--charcoal-900);
+}
+
+body {
+  font-family: var(--font-body);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
+  background: var(--cream-100);
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: var(--cream-200);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--wine-600);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--wine-800);
+}
+
+/* Selection */
+::selection {
+  background: var(--wine-800);
+  color: var(--cream-100);
+}
+
+/* Typography Classes */
+h1, h2, h3, h4, .font-serif {
+  font-family: var(--font-serif);
+  font-weight: 600;
+  line-height: 1.15;
+  color: var(--wine-900);
+}
+
+.subheading {
+  font-family: var(--font-sans);
+  text-transform: uppercase;
+  letter-spacing: 0.22em;
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--gold-500);
+}
+
+/* Layout Utilities */
+.container {
+  width: 100%;
+  max-width: 1280px;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 1.5rem;
+  padding-right: 1.5rem;
+}
+
+.container-narrow {
+  width: 100%;
+  max-width: 1024px;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 1.5rem;
+  padding-right: 1.5rem;
+}
+
+/* Buttons */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.6rem;
+  font-family: var(--font-sans);
+  font-size: 0.88rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  padding: 0.85rem 1.75rem;
+  border-radius: var(--radius-full);
+  border: 1px solid transparent;
+  cursor: pointer;
+  text-decoration: none;
+  transition: all var(--transition-smooth);
+}
+
+.btn-primary {
+  background: var(--wine-800);
+  color: var(--cream-100);
+  box-shadow: 0 4px 14px rgba(79, 9, 27, 0.28);
+}
+.btn-primary:hover {
+  background: var(--wine-900);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(79, 9, 27, 0.38);
+}
+
+.btn-gold {
+  background: linear-gradient(135deg, #E2C376 0%, #C99D42 100%);
+  color: var(--wine-950);
+  box-shadow: 0 4px 14px rgba(201, 157, 66, 0.35);
+}
+.btn-gold:hover {
+  background: linear-gradient(135deg, #F3DC9B 0%, #D4AF37 100%);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 22px rgba(201, 157, 66, 0.48);
+}
+
+.btn-secondary {
+  background: transparent;
+  color: var(--wine-800);
+  border: 1.5px solid var(--wine-800);
+}
+.btn-secondary:hover {
+  background: var(--wine-800);
+  color: var(--cream-100);
+  transform: translateY(-2px);
+}
+
+.btn-ghost-cream {
+  background: rgba(251, 240, 225, 0.12);
+  color: var(--cream-100);
+  border: 1px solid rgba(251, 240, 225, 0.35);
+  backdrop-filter: blur(8px);
+}
+.btn-ghost-cream:hover {
+  background: var(--cream-100);
+  color: var(--wine-900);
+  border-color: var(--cream-100);
+}
+
+/* Badges */
+.badge-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.35rem 0.85rem;
+  border-radius: var(--radius-full);
+  font-family: var(--font-sans);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.badge-veg {
+  background: var(--veg-green-bg);
+  color: var(--veg-green);
+  border: 1px solid rgba(46, 125, 50, 0.25);
+}
+
+.badge-gold {
+  background: rgba(201, 157, 66, 0.15);
+  color: var(--gold-600);
+  border: 1px solid rgba(201, 157, 66, 0.3);
+}
+
+.badge-wine {
+  background: rgba(79, 9, 27, 0.08);
+  color: var(--wine-800);
+  border: 1px solid rgba(79, 9, 27, 0.18);
+}
+
+/* Section Header Shared Styling */
+.section-header {
+  text-align: center;
+  max-width: 680px;
+  margin: 0 auto 3.5rem auto;
+}
+
+.section-header .subheading {
+  margin-bottom: 0.75rem;
+}
+
+.section-header h2 {
+  font-size: clamp(2rem, 4vw, 3.2rem);
+  letter-spacing: -0.01em;
+  margin-bottom: 1rem;
+}
+
+.section-header p {
+  color: var(--charcoal-600);
+  font-size: 1.05rem;
+}
+
+/* Decorative Gold Flourish */
+.gold-divider {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  margin: 1rem 0 1.5rem 0;
+}
+.gold-divider::before, .gold-divider::after {
+  content: '';
+  height: 1px;
+  width: 50px;
+  background: linear-gradient(90deg, transparent, var(--gold-500), transparent);
+}
+
+/* Card Hover Elevation */
+.card-hover {
+  transition: transform var(--transition-smooth), box-shadow var(--transition-smooth);
+}
+.card-hover:hover {
+  transform: translateY(-6px);
+  box-shadow: var(--shadow-lg);
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(12px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes pulseSubtle {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.03); }
+}
+
+.animate-fade-in {
+  animation: fadeIn 0.7s var(--transition-smooth) forwards;
+}
+
+/* Glassmorphism Backgrounds */
+.glass-nav {
+  background: rgba(250, 244, 233, 0.9);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border-bottom: 1px solid rgba(79, 9, 27, 0.08);
+}
+
+.glass-card {
+  background: rgba(255, 255, 255, 0.7);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(244, 235, 217, 0.8);
+}

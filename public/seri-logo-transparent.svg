@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 500" width="1000" height="500">
+  <defs>
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;1,600&amp;family=Montserrat:wght@700&amp;display=swap');
+      .seri-title { 
+        font-family: 'Playfair Display', Georgia, 'Times New Roman', serif; 
+        font-size: 260px; 
+        fill: #52091D; 
+      }
+      .seri-subtitle { 
+        font-family: 'Montserrat', -apple-system, BlinkMacSystemFont, sans-serif; 
+        font-size: 34px; 
+        font-weight: 700; 
+        letter-spacing: 14px; 
+        fill: #52091D; 
+      }
+    </style>
+  </defs>
+
+  <g transform="translate(500, 290)" text-anchor="middle">
+    <text class="seri-title">
+      <tspan style="font-style: normal; font-weight: 600;">S</tspan><tspan style="font-style: italic; font-weight: 600;">er</tspan><tspan style="font-style: italic; font-weight: 600;">í</tspan>
+    </text>
+  </g>
+
+  <g transform="translate(507, 410)" text-anchor="middle">
+    <text class="seri-subtitle">
+      THE GOURMET KITCHEN
+    </text>
+  </g>
+</svg>

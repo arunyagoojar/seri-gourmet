@@ -1,0 +1,43 @@
+{
+  "name": "Seri- The Gourmet Kitchen",
+  "res_id": "22182342",
+  "cuisine_string": "Bakery, Desserts",
+  "cuisines": [],
+  "rating_new": "4.1",
+  "review_count": "136",
+  "rating_subtitle": "136 Delivery Reviews",
+  "timing": "11am \u2013 9pm (Today)",
+  "is_open": "Open",
+  "address": "Plot H33, Kesar Kunj, Swej Farm, Saini Colony, Ram Nagar, Sodala, Jaipur",
+  "city_name": "Jaipur",
+  "locality": "Swej Farm / Sodala / Saini Colony",
+  "phone": "+918107142296",
+  "phone_numbers": [
+    "+918107142296"
+  ],
+  "latitude": "26.8916365000",
+  "longitude": "75.7775085000",
+  "instagram": "https://www.instagram.com/seri_thegourmetkitchen/",
+  "zomato_order_url": "https://www.zomato.com/jaipur/seri-the-gourmet-kitchen-1-sodala/order",
+  "usp": [
+    "100% Eggless Gourmet Bakery & P\u00e2tisserie",
+    "Artisanal French Macarons & Choux Pastries",
+    "Handcrafted Bombolonis (Italian Filled Doughnuts)",
+    "Bespoke Designer & Fondant Celebration Cakes",
+    "Guilt-Free Healthy Bakes (Gluten-Free & Monkfruit Sugar-Free Options)",
+    "Freshly Baked Artisanal Sourdough & Croissants",
+    "Curated Luxury Gift Hampers & Festive Boxes"
+  ],
+  "tags": [
+    "Bakery",
+    "Desserts",
+    "French Patisserie",
+    "Eggless",
+    "Custom Cakes",
+    "Artisanal Breads",
+    "Gourmet Gifting"
+  ],
+  "carousel_images": [],
+  "cover_image": "/images/brand_cover.jpeg",
+  "cover_image_url": "https://b.zmtcdn.com/data/pictures/chains/2/22182342/1758006411a3f8ac01-6d69-4d6d-b797-0d1e05d640a2.JPEG"
+}

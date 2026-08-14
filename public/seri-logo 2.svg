@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000" width="1000" height="1000">
+  <defs>
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;1,600&amp;family=Montserrat:wght@700&amp;display=swap');
+      .bg { fill: #4F091B; }
+      .plaque-fill { fill: #FBF0E1; }
+      .plaque-line { stroke: #4F091B; stroke-width: 4.5; fill: none; stroke-linejoin: round; }
+      .wordmark { font-family: 'Playfair Display', Georgia, 'Times New Roman', serif; font-size: 232px; fill: #4F091B; }
+      .subtext { font-family: 'Montserrat', -apple-system, BlinkMacSystemFont, sans-serif; font-size: 32px; font-weight: 700; letter-spacing: 11px; fill: #4F091B; }
+    </style>
+  </defs>
+
+  <rect width="1000" height="1000" class="bg" />
+
+  <!-- Outer Cream Plaque -->
+  <path d="M 500 145 C 620 145, 690 175, 715 200 C 705 230, 730 255, 765 255 C 830 285, 895 360, 935 500 C 895 640, 830 715, 765 745 C 730 745, 705 770, 715 800 C 690 825, 620 855, 500 855 C 380 855, 310 825, 285 800 C 295 770, 270 745, 235 745 C 170 715, 105 640, 65 500 C 105 360, 170 285, 235 255 C 270 255, 295 230, 285 200 C 310 175, 380 145, 500 145 Z" class="plaque-fill" />
+
+  <!-- Inner Maroon Accent Line -->
+  <path d="M 500 171 C 620 171, 690 188, 715 215.6 C 705 248.2, 730 275.8, 765 275.8 C 830 305.8, 895 375.6, 909 500 C 895 624.4, 830 694.2, 765 724.2 C 730 724.2, 705 751.8, 715 784.4 C 690 812, 620 829, 500 829 C 380 829, 310 812, 285 784.4 C 295 751.8, 270 724.2, 235 724.2 C 170 694.2, 105 624.4, 91 500 C 105 375.6, 170 305.8, 235 275.8 C 270 275.8, 295 248.2, 285 215.6 C 310 188, 380 171, 500 171 Z" class="plaque-line" />
+
+  <!-- Wordmark "Serí" -->
+  <text x="500" y="535" text-anchor="middle" class="wordmark">
+    <tspan style="font-style: normal; font-weight: 600;">S</tspan><tspan style="font-style: italic; font-weight: 600;">er</tspan><tspan style="font-style: italic; font-weight: 600;">í</tspan>
+  </text>
+
+  <!-- Subtitle "THE GOURMET KITCHEN" -->
+  <text x="506" y="640" text-anchor="middle" class="subtext">
+    THE GOURMET KITCHEN
+  </text>
+</svg>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 250" width="500" height="250">
+  <defs>
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;1,600&amp;display=swap');
+      .seri-single { 
+        font-family: 'Playfair Display', Georgia, serif; 
+        font-size: 220px; 
+        fill: currentColor; 
+      }
+    </style>
+  </defs>
+
+  <g transform="translate(250, 190)" text-anchor="middle">
+    <text class="seri-single">
+      <tspan style="font-style: normal; font-weight: 600;">S</tspan><tspan style="font-style: italic; font-weight: 600;">er</tspan><tspan style="font-style: italic; font-weight: 600;">í</tspan>
+    </text>
+  </g>
+</svg>
