@@ -52,43 +52,28 @@ export const Navbar: React.FC<NavbarProps> = () => {
           `}</style>
         </div>
 
-        {/* Center: Brand Typography Wordmark */}
+        {/* Center: Brand Typography Wordmark SVG */}
         <a
           href="#"
           style={{
             textDecoration: 'none',
-            textAlign: 'center',
             display: 'flex',
-            flexDirection: 'column',
             alignItems: 'center',
+            justifyContent: 'center',
           }}
         >
-          <span
+          <img
+            src="/seri-wordmark.svg"
+            alt="Serí — The Gourmet Kitchen"
             style={{
-              fontFamily: 'var(--font-serif)',
-              fontSize: '2.35rem',
-              fontWeight: 600,
-              letterSpacing: '0.04em',
-              color: 'var(--wine-900)',
-              lineHeight: 0.95,
+              height: '44px',
+              width: 'auto',
+              display: 'block',
+              transition: 'transform 0.2s ease',
             }}
-          >
-            <span style={{ fontStyle: 'normal' }}>S</span>
-            <span style={{ fontStyle: 'italic' }}>erí</span>
-          </span>
-          <span
-            style={{
-              fontFamily: 'var(--font-sans)',
-              fontSize: '0.55rem',
-              fontWeight: 700,
-              letterSpacing: '0.3em',
-              color: 'var(--gold-600)',
-              marginTop: '0.2rem',
-              textTransform: 'uppercase',
-            }}
-          >
-            THE GOURMET KITCHEN
-          </span>
+            onMouseEnter={(e) => (e.currentTarget.style.transform = 'scale(1.05)')}
+            onMouseLeave={(e) => (e.currentTarget.style.transform = 'scale(1.0)')}
+          />
         </a>
 
         {/* Right: Desktop Navigation & Direct Action */}

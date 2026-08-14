@@ -5,7 +5,7 @@
       .seri-single { 
         font-family: 'Playfair Display', Georgia, serif; 
         font-size: 220px; 
-        fill: currentColor; 
+        fill: #4F091B; 
       }
     </style>
   </defs>
